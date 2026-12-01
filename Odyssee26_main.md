@@ -63,8 +63,8 @@ Die ersten Bücher werden wir in verschiedenen Übersetzungen lesen. Hierfür we
 | 03.11.2026 |Kalypso und Nausikaa, Gesänge 5&6 |Maria Vieland; Helena Moor|
 | 10.11.2026 | 9. Gesang: Odysseus, Kikonen, Polyphem |Nikolai Kruscha; Luisa Hiss; Lisanne Schulze |
 | 17.11.2026 | **Sitzung entfallen** |Liska Grieve; Rojin Sayak; Hendrik Oehmke | 
-| 24.11.2026 | 10. Gesang: Aiolos, Lastrygonen, Kirke |Liska Grieve; Rojin Sayak; Hendrik Oehmke; Syd Scheller; Vincent Wöstoff; Arian Alija; Donia Ali |
-| 01.12.2026 | 11. Gesang: Unterwelt & 12. Gesang: Sirenen, Skylla und Charybdis, Helios' Rinder |Carlotta Maerevoet; Noah Grünhagen; Femke Düsterwald|
+| 24.11.2026 | 10. Gesang: Aiolos, Lastrygonen, Kirke |Liska Grieve; Rojin Sayak; Hendrik Oehmke; Vincent Wöstoff; Arian Alija; Donia Ali |
+| 01.12.2026 | 11. Gesang: Unterwelt & 12. Gesang: Sirenen, Skylla und Charybdis, Helios' Rinder |Carlotta Maerevoet; Noah Grünhagen; Femke Düsterwald; Syd Scheller|
 | 08.12.2026 | Ankunft auf Ithaka, Gesänge 13, 14, (15) | Ben-Luka Zander; Tim Urbat; Calvin Hamila; Marie Denker  |
 | 15.12.2026 | Gesänge 16&17  |Luisa Aroutunjan; Hannes Kümmerlen; Rawen Amma; Nisa Sezer; Lisa Hassansara |
 | 21.12.2026 - 03.01.2027 | **unterrichtsfrei; Über den Jahreswechsel: Lektüre 7,8,13**| |--|
@@ -598,7 +598,35 @@ Homer: Odyssee. Übersetzt von Kurt Steinmann. Penguin Random House 2016.
 
 ## Sitzung am 24.11.2026
 
+### Protokoll von Rojin Sayak
 
+**Protokoll zur Sitzung: 10. Gesang: Aiolos, Laistrygonen, Kirke**
+
+Die Sitzung wird mit dem Ende des 9ten Gesangs eingeführt. Hier beenden wir das vorherige Thema und widmen uns dem 10. Gesang der Odyssee. Der Text umfasst 3 Teile der Heimfahrt Odysseus: den Aufenthalt bei Aiolos, dem tragischen Vorfall bei den Laistrygonen und die Begegnung der Zauberin Kirke auf Aiaie.
+
+**1. Aufenthalt bei Aiolos**
+
+Der Abschnitt des 10 Gesangs wird mit der Frage: ,,Wer ist Aiolos und wie wird er beschrieben" eingeführt. Aiolos ist der Sohn des Hippotes. Er ist ein Freund der Götter und die Winde gehorchen ihm. Weiter wird beschrieben, dass Odysseus und seine Gefährten einen Monat auf seiner Insel bleiben (S.141 Z.14). Zum Abschied gibt Aiolos Odysseus einen Sack aus Rinderhaut in dem er alle Winde bis auf dem Westwind eingesperrt hat (S.141 Z.19ff.). Solange dieser Sack geschlossen bleibt, sollen Odysseus und seine Gefährten es zurück nach Ithaka schaffen. Als sie jedoch kurz vor Ithaka sind, öffnen die Gefährten den Windsack, während Odysseus schläft (S.142 Z.46ff.). Das Schiff wird daraufhin zurück zu Aiolos Insel geweht. Daraufhin wurde die Reaktion von Aiolos besprochen. Dieser wurde wütend und befahl Odysseus von der Insel zu gehen, da er von den Göttern gehasst wird (S.143 Z.72ff.). Bei der Frage, was uns diese Geschichte zeigt, wurde der Begriff ,,Tragik" sowie die ,,tragische Notwendigkeit" genannt. Die Chance in ihre Heimat zu gelangen war sehr nah und wurde den Männern wieder genommen. Es kam dabei die Frage, ob es an dem Fluch des Polyphems lag, durch die Tragik der vorherigen Ereignisse oder eine Mischung aus beidem. Dabei wurde sich auf eine Mischung geeinigt.
+
+Eine weitere Frage, die gestellt wurde, lautet: ,,Woher kam das Misstrauen der Gefährten Odysseus gegenüber, sodass sie ihm den ,,Schatz" welchen sie in dem Sack vermutet haben ihm nicht alleine überlassen wollten?". Hier wird auf die Beute von Troja verwiesen da dabei auch nicht klar ist wie genau sie aufgeteilt wurde. Das Ergebnis dieser Diskussion zeigt, dass Odysseus und seine Gefährten sich gegenseitig nicht vertrauen. Odysseus lässt niemanden an den Beutel und an das Steuer heran, was die Gefährten stutzig macht. Sie denken, dass in dem Sack Schätze wie Gold und Silber seien (S.142 Z.31ff.). Die Diskussion bringt hervor, dass die Gefährten in dieser Szene keine andere Rolle haben, als alles kaputt zu machen und dass ,,Polyphems Fluch" eine Gier auf die Truppe gesetzt hat. Es wird ebenfalls angemerkt, dass wenn Odysseus transparent mit dem Sack umgegangen wäre, es diese Problematik womöglich nicht gegeben hätte. Eine weitere Aussage aus dem Seminar lautet dass es kein eigenverantwortliches Handeln gibt sondern es eine Art Götterspiel ist, sodass sie es nicht Nachhause schaffen.
+
+**2. Laistrygonen**
+
+Die Besprechung der Laistrygonen-Episode beginnt mit der Frage, was man bei ihnen lernt. Zunächst wird die Episode mit der Polyphem-Szene verglichen. Im Seminar wird festgehalten, dass Polyphem in einer Höhle lebt und Käse macht, während die Laistrygonen in einer Stadt leben und im Vergleich dazu zivilisiert wirken (S.144 Z.104ff.). Es wird dabei deutlich gemacht, dass beide zwar Menschen essen, es bei den Laistrygonen jedoch kaum thematisiert wird und die Episode insgesamt sehr kurz ist. Es wird darauf hingewiesen, dass die vorgespielte Gastfreundschaft als Falle dient und es bei ihnen nichts außer Tod und Verderben zu holen gibt. Dabei wird angemerkt, dass der Kampf in dieser Situation nicht fair sei, da die Laistrygonen Monster sind, mit denen es die Männer nicht aufnehmen können. Daher entsteht kein heldenhafter Zweikampf. Odysseus verliert dabei sämtliche Schiffe und Gefährten. Ein Kommilitone betont, dass hier das letzte Vertrauen gebrochen wird, welches Odysseus in neue Inseln und seine Abenteuer hat. Er weist darauf hin, dass Odysseus bereits misstrauisch ist und sein Schiff deshalb nicht wie die anderen Schiffe direkt am Hafen, sondern außerhalb lässt (S.143 Z.95). Sein Schiff ist das einzige, welches wieder herauskommt (S.145 Z.133). Diese Episode zeigt erneut, dass Odysseus den Göttern verhasst ist und die Gastfreundschaft, die sie eigentlich erwarten nicht bekommen.
+
+**3. Kirke**
+
+Die letzte Episode des 10ten Gesangs beginnen wir mit der Frage: ,,Was lernen wir aus der Kirke-Episode? ". Hier wird direkt angemerkt, dass Odysseus, obwohl er von Poseidon verhasst ist, dennoch Hilfe von anderen Göttern bekommt, in diesem Fall von Hermes (S.149 Z.277). Es wird als bemerkenswert bezeichnet, dass er in dieser Situation überhaupt göttliche Hilfe bekommt. Ohne diese göttliche Hilfe wäre Odysseus Kirke schutzlos ausgeliefert. Die Gefährten kommen in dieser Episode unschuldig in Unheil. Als nächstes wird im Seminar die Dynamik zwischen Kirke und Odysseus besprochen. Diese wird als ,,schwankend" beschrieben. Kirke wollte Odysseus erst ebenfalls verwandeln, als sie jedoch bemerkt, dass dies nicht funktioniert, hing sie ihm zu Füßen und fleht ihn an ihr nichts zu tun (S.150 Z.323ff.). Dabei wird auf das Machtwechselspiel hingewiesen. Anfangs liegt Kirke ihm zu Füßen, am Ende der Episode er ihr. Es wird deutlich gemacht, dass Odysseus seine Gefährten nicht nur benutzt um nachhause zu gelangen, sondern sie auch mitnehmen möchte. Aus diesem Grund geht er zu Kirke um seine Gefährten, welche zu Schweinen verwandelt wurden, zu retten. Er bittet sie seine Gefährten zurückzuverwandeln (S.150 Z.137ff.). Insgesamt verbringen Odysseus und seine Gefährten ein Jahr bei Kirke. In dieser Szene wird im Seminar Odysseus Aufenthalt bei Kalypso mit dem Aufenthalt bei Kirke verglichen. Während er bei Kalypso zuvor nur auf ihrer Insel geblieben ist, da er angst hatte, dass sie ihm auf der Weiterfahrt hindern könnte, bleibt er bei Kirke aus freien Stücken. Das zeigt, dass es mit Kirke keine einseitige Hinziehung war. Kirke wird neben Kalypso als seine ,,love interest" beschrieben. Odysseus wollte Eurylochos töten, nur weil er ihn kritisiert hat, dass er zurück zu Kirke gehen möchte (S.153 Z.438ff.). Es sind in dieser Situation die Gefährten, welche Odysseus auffordern müssen sich nach einem Jahr wieder auf die Reise zu begeben (S.154 Z.472ff.). Kirke eröffnet ihm den Weg in seine Heimat. Es gibt weitere Mythen, welche beschreiben, dass Odysseus und Kirke mindestens einen gemeinsamen Sohn bekommen (Telegonos). Außerdem wird hierbei erneut die tragische Notwendigkeit aufgefasst. Sie versuchen erneut ihrem Schicksal zu umgehen. Dennoch wird durch den Tod von Elpenor klar, dass sie auch in dieser Episode nicht ohne Verluste gehen (S.156 Z.556ff.). Eine Kommilitonin sagt außerdem, dass Odysseus es immer wieder schafft Naturgesetze durch List zu umgehen. Sie selber würde Odysseus nicht vertrauen, da er egoistisch handelt und sich selbst über alle anderen stellt. Man erkennt in dieser Episode, dass Odysseus ohne die Hilfe von Kirke es nicht in die Unterwelt zu Theresias schaffen würde.
+
+**Literatur**
+
+Steinmann, Kurt aus dem Griechischen übersetzt und kommentiert:
+
+Homer: Odyssee (München: Penguin-Verlag, 2007, 3. Auflage)
+ 
+
+
+### Protokoll von Hendrik Oehmke
 
 
 
